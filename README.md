@@ -15,20 +15,20 @@ Every block up there is something running on a slow PC. The orange ones are why 
 
 I hunt those down, on PCs, in apps and in code, and turn what I learn into open source tools. Each one started with a real problem on my own computer.
 
-I'm a vibe coder who likes proof. I build with AI, test everything hard, and nothing goes out until it holds up.
+I build with AI, test everything hard, and nothing goes out until it holds up.
 
 ## Pick your problem
 
 <p>
-<a href="https://github.com/Bigmexican1994/lag-heatmap"><img src="film/sign-lag-heatmap.webp" width="50%" alt="lag-heatmap, finds the slow part"></a><a href="https://github.com/Bigmexican1994/zombie-alarm"><img src="film/sign-zombie-alarm.webp" width="50%" alt="zombie-alarm, finds what's holding them"></a>
+<a href="https://github.com/chrispybytes/lag-heatmap"><img src="film/sign-lag-heatmap.webp" width="50%" alt="lag-heatmap, finds the slow part"></a><a href="https://github.com/chrispybytes/zombie-alarm"><img src="film/sign-zombie-alarm.webp" width="50%" alt="zombie-alarm, finds what's holding them"></a>
 </p>
 
-**Something is slow right now.** [lag-heatmap](https://github.com/Bigmexican1994/lag-heatmap) measures what is slowing down your PC, your apps or your code, then checks that the fix really worked. It's a skill for Claude Code.
+**Something is slow right now.** [lag-heatmap](https://github.com/chrispybytes/lag-heatmap) measures what is slowing down your PC, your apps or your code, then checks that the fix really worked. It's a skill for Claude Code.
 
-**It gets slower the longer it stays on.** [zombie-alarm](https://github.com/Bigmexican1994/zombie-alarm) names the program behind it, or ranks the likely drivers. It's one Python file for Windows.
+**It gets slower the longer it stays on.** [zombie-alarm](https://github.com/chrispybytes/zombie-alarm) names the program behind it, or ranks the likely drivers. It's one Python file for Windows.
 
 ## I tried to fool it
 
-I planted bugs on purpose, shuffled them, and asked zombie-alarm what was wrong. 384 times. It got **383 right**. The one it missed, it said it couldn't tell. It never blamed an innocent program. [Here's the proof](https://github.com/Bigmexican1994/zombie-alarm/blob/main/PROOF.md).
+I planted bugs on purpose, shuffled them, and asked zombie-alarm what was wrong. 384 times. It got **383 right**. The one it missed, it said it couldn't tell. It never blamed an innocent program. [Here's the proof](https://github.com/chrispybytes/zombie-alarm/blob/main/PROOF.md).
 
-Got a wrong result? Tell me on [lag-heatmap](https://github.com/Bigmexican1994/lag-heatmap/issues) or [zombie-alarm](https://github.com/Bigmexican1994/zombie-alarm/issues). Corrections are welcome.
+Got a wrong result? Tell me on [lag-heatmap](https://github.com/chrispybytes/lag-heatmap/issues) or [zombie-alarm](https://github.com/chrispybytes/zombie-alarm/issues). Corrections are welcome.
